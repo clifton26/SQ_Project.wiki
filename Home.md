@@ -1,0 +1,83 @@
+Welcome to the SQ_Project wiki!
+
+Group Members: Clifton Clunie, Diogo Bernardo and Ruben Maia.
+
+In this space we are going to show the **User Stories** and **Acceptance Test** that have been developed on the Jenkins Pipeline. 
+
+Title: See information about team members
+
+	As a user 
+	I want to visit the team site 
+	So that I can see the information about the team and his members, like team name, members names and photo!
+	 
+	Acceptance Criteria:
+	 
+	Given that the site is up 
+	When  I look to the team information 
+	Then  I know who the team is and who are the team members
+
+Title: See individual information
+
+	As a user 
+	I want to click in a team member and go to his personal page 
+	So that I can see the specific information about the member like, name, photo, address, contacts, social media links, his CV, skills and profissional experience.
+	 
+	Acceptance Criteria:
+	 
+	Scenario 1: The link to personal page is working
+	Given that the link for a team member page is working
+	When  I click on it
+	Then  I will be redirected to that member personal page.
+
+Title: Return to team page
+
+	As a user 
+	I want click the top left icon, (team name) 
+	So that I can return to the main site page (Team Page).
+	 
+	Acceptance Criteria:
+	 
+	Given that the link in the top left is working
+	When  I click it  
+	Then  I will be redirected to the main page
+	
+
+Title: See social network of a team member
+
+	As a user 
+	I want click in the social network links of a member  
+	So that I can visit is social network page.
+	 
+	Acceptance Criteria:
+	 
+	Given that the link in of the social network is working
+	When  I click it  
+	Then  a new tab will open and I will see the profile of the social network of that member.
+	
+
+Title: See team projects
+
+	As a user 
+	I want to click in the link Projects on the menu 
+	So that I can see all projects of that team
+	 
+	Acceptance Criteria:
+	 
+	Given that the link is in the navigation menu
+	When  I click it  
+	Then  I want to be redirected to a page where all the projects of the team are exposed!
+	
+	
+Title: See projects details
+
+	As a user 
+	I want to click on a project in the Team Projects page
+	So that I can see more detailed information about those projects
+	 
+	Acceptance Criteria:
+	 
+	Given that the link in  a project is working correclty
+	When  I click it 
+	Then  I want to be redirected to a page where some details about that project are available
+---
+
