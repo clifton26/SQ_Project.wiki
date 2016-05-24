@@ -81,3 +81,43 @@ Title: See projects details
 	Then  I want to be redirected to a page where some details about that project are available
 ---
 
+Tittle: User leave a comment on the page
+	
+	As an user
+	I want to leave a comment on the page
+	So I can share my opinion with other page users.
+
+	Scenario 1 - Acceptance Test:
+
+	The site is up
+	given that the user has a valid email
+	and the comment is less than 140 characters
+	Then the page accept the comment 
+	and display a successfully message.
+
+	Scenario 2 - Acceptance Test:
+
+	The site is up
+	given that the user has a valid email
+	and the comment is more than 140 characters
+	Then the page doesn't accept the comment 
+	and display an error message.
+
+	Scenario 3 - Acceptance Test:
+
+	The site is up
+	given that the user has an invalid email
+	and the comment is less than 140 characters
+	Then the page doesn't accept the comment 
+	and display an error message.
+
+	Scenario 4 - Acceptance Test:
+
+	The site is up
+	given that the user has an invalid email
+	and the comment is more than 140 characters
+	Then the page doesn't accept the comment 
+	and display an error message.
+
+
+
