@@ -119,5 +119,23 @@ Tittle: User leave a comment on the page
 	Then the page doesn't accept the comment 
 	and display an error message.
 
+Tittle: User opens a member photo
+	
+	As an user
+	I want to open the photo of a member.
+	So I can see better the photo.
 
+	Scenario 1 - Acceptance Test:
 
+	The site is up
+	given that the user click to open the photo
+	and request was less than 10 seconds 
+	Then the page display the picture
+
+	Scenario 2 - Acceptance Test:
+
+	The site is up
+	given that the user click to open the photo
+	and request was more than 10 seconds 
+	Then the page don't display the picture
+	and show an error message. 
