@@ -53,14 +53,20 @@ So that I can see the information about the team and his members, like team name
 
 As a user 
 I want to click in a team member and go to his personal page 
-So that I can see the specific information about the member like, name, photo, address, contacts, social media links, his CV, skills and profissional experience.
+So that I can see the specific information about the member like, name, photo, address, contacts, social media links, his CV, skills and professional experience.
 	 
-	Acceptance Criteria:
-	 
-	Scenario 1: The link to personal page is working
-	Given that the link for a team member page is working
-	When  I click on it
-	Then  I will be redirected to that member personal page.
+	Scenario 1 - Acceptance Criteria:
+	
+        Given that the link for a team member page is working
+	When  I click on going to members personal page and the request was less than 20 seconds
+        Then  the site is redirected to that member personal page.
+
+        Scenario 2 - Acceptance Criteria:
+	
+        Given that the link for a team member page is working
+	When  I click on going to members personal page and the request was more than 20 seconds
+        Then  the site show an error message of "time out"
+
 
 3 - Title: Return to team page
 
