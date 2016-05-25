@@ -22,25 +22,25 @@ So that I can see the information about the team and his members, like team name
 	When  I look to the team information 
 	Then I can see a team member description
 
-        Scenario 3 - Acceptance Criteria:
+       Scenario 3 - Acceptance Criteria:
 	 
 	Given that the site is up 
 	When  I look to the team information 
 	Then  I can see a team member photo
 
-        Scenario 4 - Acceptance Criteria:
+       Scenario 4 - Acceptance Criteria:
 	 
 	Given that the site is up 
 	When  I look to the member name and description and the photo is not loaded
 	Then  the application show an error about displaying the photo.
 
-        Scenario 5 - Acceptance Criteria:
+       Scenario 5 - Acceptance Criteria:
 	 
 	Given that the site is up 
 	When  I look to the member name and photo and the description is not showed.
 	Then  the application show an error about displaying the description.
 
-        Scenario 6 - Acceptance Criteria:
+       Scenario 6 - Acceptance Criteria:
 	 
 	Given that the site is up 
 	When  I look to the member photo and description and the members name is not showed.
