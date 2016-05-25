@@ -4,7 +4,7 @@ Group Members: Clifton Clunie, Diogo Bernardo and Ruben Maia.
 
 In this space we are going to show the **User Stories** and **Acceptance Test** that have been developed on the Jenkins Pipeline. 
 
-1- Title: See information about team members
+1 - Title: See information about team members
 
 As a user 
 I want to visit the team site 
@@ -49,7 +49,7 @@ So that I can see the information about the team and his members, like team name
 
 
 
-2- Title: See individual information
+2 - Title: See individual information
 
 As a user 
 I want to click in a team member and go to his personal page 
