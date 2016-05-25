@@ -6,9 +6,9 @@ In this space we are going to show the **User Stories** and **Acceptance Test** 
 
 Title: See information about team members
 
-	As a user 
-	I want to visit the team site 
-	So that I can see the information about the team and his members, like team name, members names and photo!
+As a user 
+I want to visit the team site 
+So that I can see the information about the team and his members, like team name, members names and photo!
 
 	Scenario 1 - Acceptance Criteria:
 	 
