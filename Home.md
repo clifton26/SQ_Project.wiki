@@ -9,12 +9,45 @@ Title: See information about team members
 	As a user 
 	I want to visit the team site 
 	So that I can see the information about the team and his members, like team name, members names and photo!
-	 
-	Acceptance Criteria:
+
+	Scenario 1 - Acceptance Criteria:
 	 
 	Given that the site is up 
 	When  I look to the team information 
-	Then  I know who the team is and who are the team members
+	Then I can see a team member name.
+	 
+	Scenario 2 - Acceptance Criteria:
+	 
+	Given that the site is up 
+	When  I look to the team information 
+	Then I can see a team member description
+
+        Scenario 3 - Acceptance Criteria:
+	 
+	Given that the site is up 
+	When  I look to the team information 
+	Then  I can see a team member photo
+
+        Scenario 4 - Acceptance Criteria:
+	 
+	Given that the site is up 
+	When  I look to the member name and description and the photo is not loaded
+	Then  the application show an error about displaying the photo.
+
+        Scenario 5 - Acceptance Criteria:
+	 
+	Given that the site is up 
+	When  I look to the member name and photo and the description is not showed.
+	Then  the application show an error about displaying the description.
+
+        Scenario 6 - Acceptance Criteria:
+	 
+	Given that the site is up 
+	When  I look to the member photo and description and the members name is not showed.
+	Then  the application show an error about displaying the members name.
+
+
+
 
 Title: See individual information
 
