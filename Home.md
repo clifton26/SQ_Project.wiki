@@ -4,7 +4,7 @@ Group Members: Clifton Clunie, Diogo Bernardo and Ruben Maia.
 
 In this space we are going to show the **User Stories** and **Acceptance Test** that have been developed on the Jenkins Pipeline. 
 
-Title: See information about team members
+1- Title: See information about team members
 
 As a user 
 I want to visit the team site 
@@ -49,11 +49,11 @@ So that I can see the information about the team and his members, like team name
 
 
 
-Title: See individual information
+2- Title: See individual information
 
-	As a user 
-	I want to click in a team member and go to his personal page 
-	So that I can see the specific information about the member like, name, photo, address, contacts, social media links, his CV, skills and profissional experience.
+As a user 
+I want to click in a team member and go to his personal page 
+So that I can see the specific information about the member like, name, photo, address, contacts, social media links, his CV, skills and profissional experience.
 	 
 	Acceptance Criteria:
 	 
@@ -62,11 +62,11 @@ Title: See individual information
 	When  I click on it
 	Then  I will be redirected to that member personal page.
 
-Title: Return to team page
+3 - Title: Return to team page
 
-	As a user 
-	I want click the top left icon, (team name) 
-	So that I can return to the main site page (Team Page).
+As a user 
+I want click the top left icon, (team name) 
+So that I can return to the main site page (Team Page).
 	 
 	Acceptance Criteria:
 	 
@@ -75,11 +75,11 @@ Title: Return to team page
 	Then  I will be redirected to the main page
 	
 
-Title: See social network of a team member
+4 - Title: See social network of a team member
 
-	As a user 
-	I want click in the social network links of a member  
-	So that I can visit is social network page.
+As a user 
+I want click in the social network links of a member  
+So that I can visit is social network page.
 	 
 	Acceptance Criteria:
 	 
@@ -88,11 +88,11 @@ Title: See social network of a team member
 	Then  a new tab will open and I will see the profile of the social network of that member.
 	
 
-Title: See team projects
+5 - Title: See team projects
 
-	As a user 
-	I want to click in the link Projects on the menu 
-	So that I can see all projects of that team
+As a user 
+I want to click in the link Projects on the menu 
+So that I can see all projects of that team
 	 
 	Acceptance Criteria:
 	 
@@ -101,11 +101,11 @@ Title: See team projects
 	Then  I want to be redirected to a page where all the projects of the team are exposed!
 	
 	
-Title: See projects details
+6 - Title: See projects details
 
-	As a user 
-	I want to click on a project in the Team Projects page
-	So that I can see more detailed information about those projects
+As a user 
+I want to click on a project in the Team Projects page
+So that I can see more detailed information about those projects
 	 
 	Acceptance Criteria:
 	 
@@ -114,11 +114,11 @@ Title: See projects details
 	Then  I want to be redirected to a page where some details about that project are available
 ---
 
-Tittle: User leave a comment on the page
+7 - Tittle: User leave a comment on the page
 	
-	As an user
-	I want to leave a comment on the page
-	So I can share my opinion with other page users.
+As an user
+I want to leave a comment on the page
+So I can share my opinion with other page users.
 
 	Scenario 1 - Acceptance Test:
 
@@ -152,11 +152,11 @@ Tittle: User leave a comment on the page
 	Then the page doesn't accept the comment 
 	and display an error message.
 
-Tittle: User opens a member photo
+8 - Tittle: User opens a member photo
 	
-	As an user
-	I want to open the photo of a member.
-	So I can see better the photo.
+As an user
+I want to open the photo of a member.
+So I can see better the photo.
 
 	Scenario 1 - Acceptance Test:
 
